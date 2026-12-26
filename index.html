@@ -1,0 +1,108 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Bem Te Vi Café | Campo Grande</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--am:#f2c200;--tinta:#1d1a14;--oliva:#5f6a4a;--olivac:#e4e8d2;--cr:#fbf5e6;--tom:#c8402a}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.55 'DM Sans',sans-serif;color:var(--tinta);background:var(--cr)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Syne,sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.02em}
+a{color:inherit}
+.w{padding:0 22px;max-width:1100px;margin:0 auto}
+sec,section{padding:64px 0}
+.lab{font:700 12px/1 'DM Sans';letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font:700 16px 'DM Sans';text-decoration:none;border-radius:4px;background:var(--tinta);color:var(--am)}
+.btn.al{background:var(--am);color:var(--tinta)}
+.btn.ol{background:transparent;border:2px solid var(--tinta);color:var(--tinta)}
+header.nav{position:sticky;top:0;z-index:20;background:var(--am);border-bottom:3px solid var(--tinta)}
+header.nav .w{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font:800 19px Syne;letter-spacing:-.01em;text-decoration:none}
+header.nav nav{display:none}
+header.nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+.topo{background:var(--am);padding:0}
+.topo .tx{padding:44px 22px 36px;max-width:1100px;margin:0 auto}
+.topo h1{font-size:clamp(40px,12.6vw,96px);margin-bottom:20px}
+.topo p{font-size:19px;max-width:30ch;margin-bottom:26px}
+.topo .bt{display:flex;flex-wrap:wrap;gap:12px}
+.topo .pic img{width:100%;aspect-ratio:1200/928;object-fit:cover}
+.faixa{background:var(--tinta);color:var(--cr);padding:30px 0;text-align:center}
+.faixa b{font:800 52px Syne;color:var(--am);display:block;line-height:1}
+.faixa span{font-size:15px;letter-spacing:.04em}
+.vit{background:var(--cr)}
+.vit h2{font-size:clamp(34px,9.5vw,64px);margin-bottom:14px}
+.vit .intro{margin-bottom:34px;max-width:36ch}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.card{background:#fff;box-shadow:8px 8px 0 var(--oliva);border:2px solid var(--tinta)}
+.card .pic img{width:100%;aspect-ratio:4/3.3;object-fit:cover}
+.cb{padding:22px 22px 26px;min-width:0}
+.num{font:800 14px Syne;color:var(--tom);display:block;margin-bottom:8px}
+.cb h3{font-size:28px;margin-bottom:10px}.cb p{margin-bottom:20px}
+.ped{display:flex;align-items:center;justify-content:center;min-height:50px;background:var(--tinta);color:var(--am);font-weight:700;text-decoration:none;border-radius:4px}
+.frase{background:var(--oliva);color:var(--cr);padding:84px 0}
+.frase p{font:800 clamp(30px,8.6vw,60px)/1.08 Syne;letter-spacing:-.02em;max-width:18ch}
+.frase .lab{color:var(--olivac)}
+.casa{background:var(--am)}
+.casa h2{font-size:clamp(34px,9.5vw,64px);margin-bottom:18px}
+.casa .fach img{width:100%;aspect-ratio:3/4;object-fit:cover;border:3px solid var(--tinta);margin:26px 0}
+.casa .meu img{width:100%;aspect-ratio:1200/708;object-fit:cover;border:3px solid var(--tinta);margin-top:26px}
+.casa address{font-style:normal;font-weight:700;margin-top:14px}
+.gal h2{font-size:clamp(34px,9.5vw,64px);margin-bottom:30px}
+.gg{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.gg img{width:100%;aspect-ratio:4/3;object-fit:cover;border:2px solid var(--tinta)}
+.dep{background:var(--tinta);color:var(--cr)}
+.dep h2{font-size:clamp(32px,9vw,60px);margin-bottom:30px}.dep .lab{color:var(--am)}
+.rv{border-top:2px solid var(--am);padding:26px 0}
+.st{color:var(--am);letter-spacing:.2em;font-size:20px;margin-bottom:10px}
+.rv blockquote{font-size:18px;margin-bottom:14px}
+.rv figcaption{font-weight:700;color:var(--am)}.rv figcaption span{font-weight:400;color:var(--cr);opacity:.85}
+.ped2{background:var(--olivac)}
+.ped2 h2{font-size:clamp(34px,9.5vw,64px);margin-bottom:12px}
+form{background:#fff;border:2px solid var(--tinta);box-shadow:8px 8px 0 var(--tinta);padding:24px;margin-top:26px}
+fieldset{border:0;padding:0;min-width:0}legend{font:800 22px Syne;margin-bottom:14px}
+fieldset label{display:flex;align-items:center;padding:12px 16px;margin-bottom:10px;border:2px solid var(--tinta);border-radius:4px;background:var(--cr);font-weight:500}
+label:has(input[type=checkbox]:checked){background:var(--tinta);color:var(--am)}
+label:has(:focus-visible){outline:3px solid var(--tom);outline-offset:2px}
+form>label{display:block;margin:18px 0 8px;font-weight:700}
+input[type=text]{padding:0 14px;border:2px solid var(--tinta);border-radius:4px;background:var(--cr);font-family:inherit}
+[data-msg]{margin:18px 0;padding:14px;background:var(--cr);border-left:5px solid var(--am);font-size:16px}
+form .btn{width:100%;background:var(--tinta);color:var(--am)}
+.duv h2{font-size:clamp(34px,9.5vw,64px);margin-bottom:26px}
+details{border-top:2px solid var(--tinta)}details:last-of-type{border-bottom:2px solid var(--tinta)}
+summary{font:700 18px 'DM Sans';padding:10px 0}details p{padding:0 0 20px;max-width:60ch}
+.hor{background:var(--tinta);color:var(--cr)}.hor .lab{color:var(--am)}
+.hor h2{font-size:clamp(34px,9.5vw,64px);margin-bottom:26px}
+.hor ul{list-style:none;padding:0;margin-bottom:28px}
+.hor li{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid rgba(251,245,230,.28)}
+.hor li b{color:var(--am)}
+.hor address{font-style:normal;margin-bottom:22px}
+footer{background:var(--am);padding:34px 22px 110px;text-align:center;font-weight:700}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+.fixo .btn{width:100%;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+@media(min-width:900px){header.nav nav{display:flex;gap:28px;font-weight:700}header.nav nav a{text-decoration:none}
+.topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.topo .tx{align-self:center;padding:60px 48px 60px max(22px,calc((100vw - 1100px)/2))}.topo .pic img{height:100%;min-height:560px;aspect-ratio:auto}
+.topo h1{font-size:clamp(40px,4.2vw,62px)}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card:last-child{grid-column:1/-1}.gg{grid-template-columns:repeat(2,minmax(0,1fr))}.fixo{display:none}}
+</style></head><body>
+<header class="nav"><div class="w"><a class="logo" href="#">Bem Te Vi Café</a><nav><a href="#cardapio">Pratos</a><a href="#casa">A casa</a><a href="#pedido">Pedido</a><a href="#horario">Horário</a></nav><a data-btn data-botao-topo class="btn" href="#pedido">Fazer pedido</a></div></header>
+<section class="topo" style="padding:0"><div class="tx"><span class="lab" data-abre="0">Cafeteria · Campo Grande</span><h1 data-abre="1">Bem Te Vi, o café da casa amarela.</h1><p data-abre="2">Café, pratos e bolo numa esquina de Campo Grande. Veja o que sai da cozinha e peça pelo WhatsApp.</p><div class="bt" data-abre="3" data-cta-topo><a data-btn class="btn" href="#pedido">Monte seu pedido</a><a data-btn class="btn ol" href="#cardapio">Ver os pratos</a></div></div><div class="pic"><img src="img/hero.jpg" alt="Cappuccino na xícara amarela do Bem Te Vi" width="1200" height="928"></div></section>
+<div class="faixa"><b>4,8</b><span>nota no Google · 337 avaliações</span></div>
+<section class="vit" id="cardapio"><div class="w"><span class="lab" style="color:var(--tom)">Da cozinha</span><h2>O que tem na mesa</h2><p class="intro">Fotos de pratos servidos na casa. Escolha e peça: a mensagem já vai pronta.</p><div class="cards"><article class="card" data-entra="foto"><div class="pic"><img src="img/c1.jpg" alt="Cogumelos com torradas" loading="lazy"></div><div class="cb"><span class="num">01</span><h3>Cogumelos com torradas</h3><p>Cogumelos no molho de tomate, servidos na frigideira de ferro com torradas.</p><a data-btn class="ped" href="https://wa.me/5567992202376?text=Oi%2C%20Bem%20Te%20Vi%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%20cogumelos%20com%20torradas." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/c2.jpg" alt="Prato com ovo" loading="lazy"></div><div class="cb"><span class="num">02</span><h3>Prato com ovo</h3><p>Ovo frito, tomate picado e cebolinha, servido no prato de louça.</p><a data-btn class="ped" href="https://wa.me/5567992202376?text=Oi%2C%20Bem%20Te%20Vi%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20prato%20com%20ovo." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/c3.jpg" alt="Sanduíche" loading="lazy"></div><div class="cb"><span class="num">03</span><h3>Sanduíche</h3><p>Pão tostado com folhas verdes, no prato de cerâmica.</p><a data-btn class="ped" href="https://wa.me/5567992202376?text=Oi%2C%20Bem%20Te%20Vi%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20sandu%C3%ADche." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/c4.jpg" alt="Cappuccino" loading="lazy"></div><div class="cb"><span class="num">04</span><h3>Cappuccino</h3><p>Cappuccino com desenho na espuma, na xícara amarela da casa.</p><a data-btn class="ped" href="https://wa.me/5567992202376?text=Oi%2C%20Bem%20Te%20Vi%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20cappuccino." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/c5.jpg" alt="Bolo de chocolate" loading="lazy"></div><div class="cb"><span class="num">05</span><h3>Bolo de chocolate</h3><p>Fatia de bolo de chocolate com cobertura cremosa.</p><a data-btn class="ped" href="https://wa.me/5567992202376?text=Oi%2C%20Bem%20Te%20Vi%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20bolo%20de%20chocolate." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="frase"><div class="w"><span class="lab">A casa</span><p data-palavras>Tem um passarinho amarelo na xícara, na porta e na mesa. É por ele que você acha a casa.</p></div></section>
+<section class="casa" id="casa"><div class="w"><span class="lab">Onde fica</span><h2>Procure a fachada amarela</h2><p>Mesas na calçada, vidro até o chão e o letreiro Bem Te Vi no alto. Fica na Vila Rosa Pires, em Campo Grande.</p><div class="fach" data-entra="foto"><div class="pic"><img src="img/casa.jpg" alt="Fachada amarela do Bem Te Vi Café" loading="lazy"></div></div><p>Dá para sentar do lado de fora ou escolher uma mesa lá dentro.</p><div class="meu" data-entra="foto"><div class="pic"><img src="img/mesas.jpg" alt="Mesas na calçada do Bem Te Vi" loading="lazy"></div></div><address>R. José Antônio, 1479 · Vila Rosa Pires<br>Campo Grande - MS</address></div></section>
+<section class="gal"><div class="w"><span class="lab" style="color:var(--oliva)">De perto</span><h2>Detalhes da mesa</h2><div class="gg"><img src="img/g1.jpg" alt="Cogumelos no molho de tomate" loading="lazy"><img src="img/g2.jpg" alt="Ovo frito com cebolinha" loading="lazy"><img src="img/g3.jpg" alt="Bolo de chocolate de perto" loading="lazy"><img src="img/g4.jpg" alt="Número da mesa sobre a madeira" loading="lazy"></div></div></section>
+<section class="dep"><div class="w"><span class="lab">Quem foi</span><h2>Quem deu 5 estrelas</h2><figure class="rv"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Gostei muito! Fomos super bem atendidos, e o ambiente é uma graça, com uma decoração linda e muito aconchegante!<br><br>Eu pedi um croissant de bacon e minha namorada pediu um cuscuz de linguiça. Os dois estavam deliciosos!<br><br>Adoramos a experiência e super indicamos! Com certeza voltaremos.</blockquote><figcaption>João Paulo G. <span>no Google</span></figcaption></figure><figure class="rv"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Lugar com acolher e aconchegante, comida muito boa. Experiência impecável, com o serviço, sabores e apresentação do alimento.<br>Muito bom, super recomendo.</blockquote><figcaption>Ingrid S. <span>no Google</span></figcaption></figure><figure class="rv"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Gostei muito. A comida é bem gostosa, bem temperada, bem doce. O atendimento é o que merece maior destaque, todos os funcionários são muito educados e prestativos.</blockquote><figcaption>Juliana C. <span>no Google</span></figcaption></figure></div></section>
+<section class="ped2" id="pedido"><div class="w"><span class="lab" style="color:var(--oliva)">Pedido</span><h2>Monte o seu pedido</h2><p>Marque o que você quer e envie. Os valores a gente combina na conversa.</p>
+<form data-pedido="5567992202376" data-oi="Oi, Bem Te Vi Café! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Pode me passar os valores?"><fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="cogumelos com torradas" checked>Cogumelos com torradas</label><label><input type="checkbox" value="prato com ovo">Prato com ovo</label><label><input type="checkbox" value="sanduíche">Sanduíche</label><label><input type="checkbox" value="cappuccino">Cappuccino</label><label><input type="checkbox" value="bolo de chocolate">Bolo de chocolate</label></fieldset><label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"><p data-msg aria-live="polite">Oi, Bem Te Vi Café! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia class="btn" href="https://wa.me/5567992202376" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="w"><span class="lab" style="color:var(--oliva)">Dúvidas</span><h2>Perguntas rápidas</h2><details><summary>Como faço o pedido?</summary><p>Monte o pedido aqui no site e envie pelo WhatsApp. A mensagem já sai pronta.</p></details><details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details><details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details><details><summary>Qual o horário?</summary><p>Terça das 08:30 às 18:30, quarta a sexta das 08:00 às 18:30, sábado das 08:00 às 15:00 e domingo das 08:00 às 12:00. Segunda fechado.</p></details><details><summary>Onde fica?</summary><p>R. José Antônio, 1479, Vila Rosa Pires, Campo Grande - MS.</p></details><details><summary>Posso pedir algo que não está aqui?</summary><p>Pode. Escreva no WhatsApp o que você quer e a equipe responde.</p></details></div></section>
+<section class="hor" id="horario"><div class="w"><span class="lab">Horário e endereço</span><h2>Quando abrir a porta</h2><ul><li><span>Segunda</span><b>Fechado</b></li><li><span>Terça</span><b>08:30 – 18:30</b></li><li><span>Quarta</span><b>08:00 – 18:30</b></li><li><span>Quinta</span><b>08:00 – 18:30</b></li><li><span>Sexta</span><b>08:00 – 18:30</b></li><li><span>Sábado</span><b>08:00 – 15:00</b></li><li><span>Domingo</span><b>08:00 – 12:00</b></li></ul><address>R. José Antônio, 1479<br>Vila Rosa Pires, Campo Grande - MS</address><a data-btn class="btn al" href="https://maps.google.com/?cid=875397526611474398" target="_blank" rel="noopener">Ver no mapa</a></div></section>
+<footer>Bem Te Vi Café · Campo Grande - MS</footer>
+<div class="fixo" id="fixo"><a data-btn class="btn al" style="background:var(--tinta);color:var(--am)" href="#pedido">Fazer pedido</a></div>
+<script src="kit.js" defer></script><script>(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
